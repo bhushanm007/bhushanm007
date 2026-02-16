@@ -1,8 +1,6 @@
 <h2 align="left">Hi 👋, I'm Bhushan More</h1>
 <h4 align="left">Results-driven Data Analyst with 6+ years of experience in BI, SQL development, and dashboard engineering. Passionate about building scalable data solutions, optimizing business performance, and leveraging analytics for strategic decision-making.</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhushanm007" alt="bhushanm007" /></a> </p>
-
 - 🔭 I’m currently working on **End-to-End Data Analytics Portfolio Projects**
 
 - 🌱 I’m currently learning **Advanced Python for Data Science & Machine Learning Agentic AI Systems (Autonomous LLM Workflows & Multi-Agent Architectures)**
